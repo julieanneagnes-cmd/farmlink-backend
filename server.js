@@ -1,6 +1,6 @@
+require('dotenv').config();                 // ← ✅ UNA LAHAT! Bago ang iba!
 const express = require('express');
 const cors = require('cors');
-require('dotenv').config();
 const connectDB = require('./config/db.js');
 
 const app = express();
