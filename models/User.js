@@ -8,6 +8,6 @@ const userSchema = new mongoose.Schema({
   barangay: { type: String, required: true },
   contact: { type: String, required: true },
   farmName: { type: String, required: true }
-});
+}, { collection: 'users' }); 
 
 module.exports = mongoose.model('User', userSchema);
